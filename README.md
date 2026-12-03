@@ -20,7 +20,7 @@ A structured 7-day coding sprint focused on rebuilding core full-stack engineeri
 ## 💻 How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Raw-Coder-Rahul/mern-warmup-week1.git
    ```
 2. Navigate to any day's folder and run the JavaScript file using Node:
    ```bash
