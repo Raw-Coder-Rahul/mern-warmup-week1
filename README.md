@@ -10,7 +10,7 @@ A structured 7-day coding sprint focused on rebuilding core full-stack engineeri
 
 ## 📅 7-Day Progress Log
 - [x] **Day 1 (`day-01-js-basics`):** ES6+ array transformations (`map`, `filter`, `reduce`), object destructuring, and Hash Map logic (`Two Sum`, `Contains Duplicate`).
-- [ ] **Day 2 (`day-02-async-js`):** Promises, `async/await`, Fetch API, and error handling with `try/catch`.
+- [x] **Day 2 (`day-02-async-js`):** Promises, `async/await`, Fetch API, and error handling with `try/catch`.
 - [ ] **Day 3 (`day-03-dsa-arrays`):** Core array & hash map DSA problems with time/space complexity analysis.
 - [ ] **Day 4 (`day-04-dsa-strings`):** String manipulation and sliding window algorithms.
 - [ ] **Day 5 (`day-05-express-basics`):** Express.js server setup, RESTful CRUD routes, custom middleware, and centralized error handling.
