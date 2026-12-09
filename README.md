@@ -14,7 +14,7 @@ A structured 7-day coding sprint focused on rebuilding core full-stack engineeri
 - [x] **Day 3 (`day-03-dsa-arrays`):** Core array & hash map DSA problems with time/space complexity analysis.
 - [x] **Day 4 (`day-04-dsa-strings`):** String manipulation and sliding window algorithms.
 - [x] **Day 5 (`day-05-express-basics`):** Express.js server setup, RESTful CRUD routes, custom middleware, and centralized error handling.
-- [ ] **Day 6 (`day-06-react-warmup`):** React functional components, `useState`, `useEffect`, and frontend-to-backend API integration.
+- [x] **Day 6 (`day-06-react-warmup`):** React functional components, `useState`, `useEffect`, and frontend-to-backend API integration.
 - [ ] **Day 7:** Code refactoring, documentation cleanup, and Week 1 review.
 
 ## 💻 How to Run Locally
